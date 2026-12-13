@@ -23,8 +23,11 @@ Also follow **`AGENTS.md`** (Expo's official guidance): Expo SDK **58**. Check t
 ```
 src/app/             Expo Router screens (every file = a screen; _layout.tsx = navigator)
 src/components/      Reusable UI
-src/lib/             supabase client, mapbox setup, helpers
-src/types/           Shared TS types (incl. generated DB types)
+src/components/map/  ALL map-library code (FoodMap, markers, supercluster clustering)
+src/constants/       Theme colours, default places
+src/data/            Temporary test data (test-spots.ts; replaced by Supabase in Phase 3)
+src/lib/             Hooks and helpers (use-user-location; later the Supabase client)
+src/types/           Shared TS types (geo, spot; later generated DB types)
 supabase/migrations/ SQL migrations (schema, RLS, RPC functions)
 supabase/functions/  Edge Functions (oEmbed fetch, caption → place matching, thumbnail refresh)
 ```

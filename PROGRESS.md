@@ -10,12 +10,12 @@
 ## Step 0: confirm the toolchain
 - [ ] Install **Expo Go** on the iPhone
 - [ ] Run `npx expo start`, scan the QR code with the iPhone camera, and see the demo app (use `--tunnel` if it can't connect)
-- [ ] First git commit
+- [x] First git commit, pushed to GitHub (private repo)
 
 ## Phase 1: Map
-- [ ] Remove the demo screens (`npm run reset-project`, or delete them by hand)
-- [ ] Full-screen Apple Map (`react-native-maps`) centred on the user's location, falling back to downtown Ottawa
-- [ ] Hard-coded test thumbnails pinned on the map, plus clustering (`supercluster`)
+- [x] Remove the demo screens
+- [x] Full-screen Apple Map (`react-native-maps`) centred on the user's location, falling back to downtown Ottawa (tested on iPhone ✅)
+- [x] Test food-photo pins (`src/data/test-spots.ts`: 10 Toronto + 5 Ottawa, placeholder photos) plus clustering (`supercluster`); tapping a pin shows a temporary alert. *Passes all checks; **iPhone test pending**.*
 
 ## Phase 2: Video popup
 - [ ] Tapping a thumbnail opens a popup over the map: TikTok embed (`react-native-webview`), restaurant name and address, and a Directions button
@@ -38,4 +38,4 @@
 - When to pay for the Apple Developer account (not needed until Phase 5, or earlier if moving to Mapbox)
 
 ## Known issues
-- `npx tsc --noEmit` reports 3 errors, all in Expo's demo files. Expected to disappear after the first `expo start` (which generates `expo-env.d.ts`) and the demo cleanup.
+- None right now. The type check, lint and expo-doctor all pass.
